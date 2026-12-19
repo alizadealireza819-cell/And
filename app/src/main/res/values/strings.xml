@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">راز عمارت شیشه</string>
+    <string name="game_subtitle">ماجرای یک شب مهتابی در خانه ساعت‌ساز</string>
+    <string name="btn_start">شروع ماجراجویی</string>
+    <string name="btn_play_again">بازی دوباره</string>
+    <string name="btn_close">بستن</string>
+    <string name="btn_reset">شروع از نو</string>
+    <string name="btn_confirm">تأیید</string>
+    <string name="btn_inspect">بررسی</string>
+    <string name="label_hint">راهنما</string>
+    <string name="label_lens">نشانگرها</string>
+    <string name="label_sound">صدا</string>
+    <string name="label_rooms">اتاق‌ها</string>
+    <string name="label_inventory_empty">جیب شما فعلاً خالی است — به اشیا ضربه بزنید</string>
+    <string name="label_selected_prefix">انتخاب شده: %1$s</string>
+    <string name="cd_room_scene">صحنه اتاق بازی</string>
+    <string name="cd_title_art">تصویر عمارت شیشه در شب</string>
+    <string name="cd_sound_toggle">تغییر وضعیت صدا</string>
+    <string name="cd_hint_button">دریافت راهنما</string>
+    <string name="cd_hotspot_toggle">نمایش نشانگر اشیای تعاملی</string>
+    <string name="cd_room_map">جابه‌جایی بین اتاق‌ها</string>
+    <string name="cd_close_modal">بستن پنجره</string>
+    <string name="cd_inspect_item">مشاهده جزئیات شی</string>
+    <string name="victory_title">راز عمارت گشوده شد</string>
+    <string name="victory_subtitle">با درخشش نگین فیروزه، تمام پنجره‌های ارسی دوباره زنده شدند و سپیده‌دم از راه رسید.</string>
+    <string name="stat_time">زمان</string>
+    <string name="stat_hints">راهنما</string>
+    <string name="stat_discoveries">کشفیات</string>
+</resources>

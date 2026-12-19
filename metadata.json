@@ -1,0 +1,6 @@
+{
+  "name": "راز عمارت شیشه",
+  "description": "بازی معمایی نقطه‌وکلیک (Point & Click) در یک عمارت قدیمی ایرانی با صحنه‌های تصویرسازی‌شده و پازل‌های تعاملی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
